@@ -17,7 +17,7 @@ An Android application for helping learners in memorizing study materials more e
 
 First, the user creates a template, which is called a "type", for notes indicating what elements notes can have. Next, the user creates one or more schedules, which typically should follow spaced repetition rules. After that, the application is set up and ready for note-taking. That is, whenever the user wants to memorize something using spaced repetition, she creates a note of those materials and assigns a schedule to it. The application will bring the note into the timeline, where is the place the user will revise the notes, whenever appropriate.
 
-![Ahmad Zendebudi - Main elements diagram](docs/images/CD759845-2AC8-4FB0-98A6-FA0ADA53B69D.jpeg)
+![Ahmad Zendebudi - Main elements diagram](SpacedNotes/docs/images/CD759845-2AC8-4FB0-98A6-FA0ADA53B69D.jpeg)
 
 **Types:**
 <p>Users can define one or more "types". each type is like a blueprint from which notes can be created. Conversely, each note must be made from one and only one type. A Type indicates the kind of elements and the style of each element in the notes that are created from it. Currently, elements supported for types are texts, text lists, photos, and section dividers. A type might consist of any number of any of these elements.</p>
